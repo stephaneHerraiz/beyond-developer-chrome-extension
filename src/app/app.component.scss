@@ -1,0 +1,38 @@
+section {
+    display: table;
+    width: 100%;
+    margin-bottom: 1em;
+  }
+
+  section button {
+    margin-right: 1em;
+  }
+  
+  .list {
+   max-width: 500px;
+  }
+
+  .config-form {
+    min-width: 150px;
+    max-width: 500px;
+    width: 100%;
+  }
+
+  .form-full-width {
+    width: 100%;
+  }
+
+  .toolbar-spacer {
+    flex: 1 1 auto;
+  }
+  
+  .example-headers-align .mat-expansion-panel-header-description {
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .example-headers-align .mat-mdc-form-field + .mat-mdc-form-field {
+    margin-left: 8px;
+    
+  }
+  

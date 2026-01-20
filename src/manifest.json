@@ -1,0 +1,27 @@
+{
+  "name": "Beyond Developer tools",
+  "version": "1.0.0",
+  "description": "Developpers tools for the Beyond Suite plateform",
+  "manifest_version": 3,
+  "action": {
+    "default_title": "Beyond Developer tools",
+    "default_popup": "index.html",
+    "default_icon": "assets/images/beyond32.png"
+  },
+  "icons": {
+    "32": "assets/images/beyond32.png",
+    "48": "assets/images/beyond48.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "declarativeNetRequest",
+    "identity",
+    "alarms",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}
